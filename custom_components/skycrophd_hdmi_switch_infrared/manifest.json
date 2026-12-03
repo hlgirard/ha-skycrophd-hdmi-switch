@@ -11,11 +11,11 @@
   "dependencies": [
     "infrared"
   ],
-  "documentation": "https://github.com/hlgirard/hacs-skycrophd-hdmi-switch",
+  "documentation": "https://github.com/hlgirard/ha-skycrophd-hdmi-switch",
   "integration_type": "device",
   "iot_class": "assumed_state",
-  "issue_tracker": "https://github.com/hlgirard/hacs-skycrophd-hdmi-switch/issues",
+  "issue_tracker": "https://github.com/hlgirard/ha-skycrophd-hdmi-switch/issues",
   "quality_scale": "gold",
   "requirements": [],
-  "version": "0.1.0"
+  "version": "0.1.1"
 }
