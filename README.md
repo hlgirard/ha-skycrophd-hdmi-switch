@@ -31,11 +31,26 @@ page) and **repair issues** when its emitter or receiver disappears.
 
 ## Installation
 
-### HACS
+### Marketplace (recommended)
 
-1. Add this repository as a custom repository in HACS (category: *Integration*).
-2. Install **SkycropHD HDMI Switch Infrared**.
+[![Open your Home Assistant instance and open this repository in the Marketplace.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=hlgirard&repository=ha-skycrophd-hdmi-switch&category=integration)
+
+1. In Home Assistant, open the **Marketplace** and search for **SkycropHD HDMI
+   Switch Infrared**.
+2. Open it and select **Download**.
 3. Restart Home Assistant.
+
+<details>
+<summary>Fallback: add it as a custom repository</summary>
+
+If the integration doesn't show up in search, add it to the Marketplace by
+hand:
+
+1. In the **Marketplace**, click on "Add from link"
+2. Enter `https://github.com/hlgirard/ha-skycrophd-hdmi-switch`
+3. Follow the steps above to download it and restart Home Assistant.
+
+</details>
 
 ### Manual
 
